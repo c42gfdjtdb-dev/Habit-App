@@ -1,0 +1,13 @@
+{
+  "name": "Habit – Dein Habit Tracker",
+  "short_name": "Habit",
+  "description": "Kleine Schritte, große Veränderungen.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11131b",
+  "theme_color": "#11131b",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
