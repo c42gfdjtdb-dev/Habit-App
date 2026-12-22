@@ -33,24 +33,16 @@
     </aside>
 
     <main class="main-content">
-      <header class="topbar">
-        <button class="mobile-menu" id="mobileMenu" aria-label="Menü öffnen">☰</button>
-        <div class="breadcrumb">DEIN WORKSPACE <span>/</span> <b id="crumbLabel">ÜBERSICHT</b></div>
-        <div class="top-actions"><span class="today-date" id="todayDate"></span><button class="icon-button" id="themeToggle" aria-label="Farbschema wechseln">☼</button><button class="avatar top-avatar" aria-label="Profil">H</button></div>
-      </header>
+      <header class="topbar reference-topbar"><button class="icon-button" id="settingsShortcut" aria-label="Einstellungen">⚙</button><div class="top-actions reference-actions"><button class="icon-button" id="proShortcut">PRO</button><button class="icon-button" id="filterShortcut">☰</button><button class="icon-button" id="statsShortcut">⌁</button><button class="add-round" id="newHabit"><span>＋</span></button></div></header>
 
       <section class="view active" id="view-today">
-        <div class="welcome-row">
-          <div><div class="eyebrow"><span class="live-dot"></span> DEIN KLEINER FORTSCHRITT</div><h1>Hallo! <span class="wave">✦</span></h1><p class="subtitle">Jeder kleine Schritt bringt dich näher an dein Ziel.</p></div>
-          <button class="primary-button" id="newHabit"><span>＋</span> Neues Habit</button>
-        </div>
-        <div class="stats-grid">
+        <div class="reference-heading"><div class="eyebrow">DEIN HEUTIGER FORTSCHRITT</div><h1>Deine Habits</h1><p class="subtitle">Kleine Schritte, jeden Tag.</p></div><div class="stats-grid">
           <article class="stat-card"><div class="stat-top"><span>HEUTE ERLEDIGT</span><span class="stat-icon mint">✓</span></div><div class="stat-value" id="doneToday">0<span class="stat-unit"> / 0</span></div><div class="stat-foot"><div class="progress-track"><div id="todayProgress" class="progress-fill"></div></div><small id="todayPercent">Starte mit deinem ersten Habit</small></div></article>
           <article class="stat-card"><div class="stat-top"><span>AKTUELLE SERIE</span><span class="stat-icon orange">♨</span></div><div class="stat-value" id="currentStreak">0 <span class="stat-unit">Tage</span></div><div class="stat-foot"><small>Bleib in deinem Rhythmus</small></div></article>
           <article class="stat-card"><div class="stat-top"><span>IN DIESEM MONAT</span><span class="stat-icon purple">✦</span></div><div class="stat-value" id="monthRate">0<span class="stat-unit">%</span></div><div class="stat-foot"><small>Deine bisherige Erfolgsquote</small></div></article>
         </div>
         <div class="section-heading"><div><div class="eyebrow">DEIN ALLTAG</div><h2>Deine Habits</h2></div><button class="text-button" data-go="habits">Alle ansehen <span>→</span></button></div>
-        <div id="todayHabits" class="habit-list"></div>
+        <div id="todayHabits" class="habit-list reference-habits"></div>
         <div class="bottom-grid">
           <section class="panel week-panel"><div class="panel-heading"><div><div class="eyebrow">KONSISTENZ</div><h3>Diese Woche</h3></div><span class="soft-pill">Letzte 7 Tage</span></div><div id="weekChart" class="week-chart"></div></section>
           <section class="panel tip-panel"><div class="tip-icon">✧</div><div class="eyebrow">KLEINE ERINNERUNG</div><h3>Fortschritt statt Perfektion.</h3><p>Ein ausgelassener Tag macht deine bisherigen Erfolge nicht ungeschehen. Fang einfach wieder an.</p></section>
@@ -75,6 +67,7 @@
         <section class="panel settings-panel"><div class="setting-row"><div><strong>Erscheinungsbild</strong><p>Wähle zwischen hellem und dunklem Design.</p></div><button class="secondary-button" id="settingsTheme">Design wechseln</button></div><div class="setting-row"><div><strong>Erinnerungen</strong><p>Erlaube Benachrichtigungen für deine Gewohnheiten.</p><small id="notificationStatus">Noch nicht aktiviert</small></div><button class="secondary-button" id="enableNotifications">Aktivieren</button></div><div class="setting-row"><div><strong>Daten sichern</strong><p>Exportiere deine Habits und Check-ins als JSON-Datei.</p></div><button class="secondary-button" id="exportData">Daten exportieren</button></div><div class="setting-row"><div><strong>Daten wiederherstellen</strong><p>Importiere eine zuvor exportierte Sicherung.</p></div><button class="secondary-button" id="importData">Datei importieren</button><input type="file" id="importFile" accept="application/json" hidden></div><div class="setting-row danger-row"><div><strong>Alle Daten löschen</strong><p>Entfernt alle lokal gespeicherten Habits und Check-ins.</p></div><button class="danger-button" id="resetData">Zurücksetzen</button></div></section>
         <p class="settings-note">Deine Daten werden in dieser ersten Version auf diesem Gerät gespeichert. Cloud-Synchronisierung und zuverlässige Push-Erinnerungen richten wir als nächsten Schritt ein.</p>
       </section>
+      <nav class="reference-bottom-nav" aria-label="Ansichten"><button class="bottom-tab active" data-mode="tiles">▦</button><button class="bottom-tab" data-mode="list">☷</button><button class="bottom-tab" data-mode="grid">▤</button></nav>
       <footer class="footer">Mit kleinen Schritten. <span>♥</span> Gemacht für deinen Fortschritt.</footer>
     </main>
   </div>
